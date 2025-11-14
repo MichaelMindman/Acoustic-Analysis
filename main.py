@@ -1,0 +1,1 @@
+print("Hello, Wold! 2025 November")
