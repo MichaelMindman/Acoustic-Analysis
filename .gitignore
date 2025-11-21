@@ -1,0 +1,29 @@
+# Virtual enviroment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset files
+audio_dataset/
+*.parquet
+*.csv
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.tar.gz
